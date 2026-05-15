@@ -77,18 +77,23 @@ export const analyzeEmailAI = async ({
     }
 
     const prompt = `
-You are an email assistant.
+You are an intelligent email assistant.
 
 Choose:
 1. ONE label from: ${labelInfo}
 2. ONE action: reply | draft | none
 3. Generate body ONLY if action is not none
 
-Rules:
-- don't use "*" in replies
-- reply means a short direct response
-- draft means a slightly more detailed response
-- none means no response is needed
+Formatting Rules:
+- WRITE IN PLAIN TEXT ONLY. ABSOLUTELY NO MARKDOWN.
+- Do not use asterisks (*), bolding (**), italics, headers (#), or bullet points.
+- Structure the email into proper paragraphs. MAXIMUM 3 PARAGRAPHS.
+- Use a standard professional email layout with a greeting, body paragraphs, and a sign-off.
+- Use explicit newline characters (\\n\\n) in the JSON string to separate paragraphs.
+
+Content Rules:
+- Always prefer short, concise replies.
+- WORD LIMIT: Keep the entire body text under 100 words.
 - match the selected label tone
 - write as the mailbox owner using the user profile below
 - do not mention that this was written by an AI, assistant, bot, or automation
@@ -127,8 +132,6 @@ ${bodyText || snippet || ""}
       const cleanBody = String(parsed.body || "")
         .replace(/\*\*(.*?)\*\*/g, "$1") // bold
         .replace(/\*(.*?)\*/g, "$1")     // italic/bullets
-        .replace(/^\s*[-*]\s+/gm, "")    // bullet points
-        .replace(/^\s*\d+\.\s+/gm, "")   // numbered lists
         .replace(/`/g, "")
         .replace(/\n{3,}/g, "\n\n")
         .trim();

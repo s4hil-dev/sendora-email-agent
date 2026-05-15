@@ -41,13 +41,20 @@ const textFromPayload = (payload) => {
 const encodeRawMessage = ({ to, subject, body, inReplyTo, references }) => {
   const headers = [
     `To: ${to}`,
-    `Subject: ${subject.startsWith("Re:") ? subject : `Re: ${subject}`}`
+    `Subject: ${subject.startsWith("Re:") ? subject : `Re: ${subject}`}`,
+    `Content-Type: text/html; charset="UTF-8"`
   ];
 
   if (inReplyTo) headers.push(`In-Reply-To: ${inReplyTo}`);
   if (references) headers.push(`References: ${references}`);
 
-  return Buffer.from(`${headers.join("\r\n")}\r\n\r\n${body || ""}`)
+  const htmlBody = `
+    <div style="font-family: 'Outfit', Arial, sans-serif; font-size: 16px; color: #333333; line-height: 1.6;">
+      ${(body || "").replace(/\n/g, "<br>")}
+    </div>
+  `;
+
+  return Buffer.from(`${headers.join("\r\n")}\r\n\r\n${htmlBody}`)
     .toString("base64")
     .replace(/\+/g, "-")
     .replace(/\//g, "_")
