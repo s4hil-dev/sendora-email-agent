@@ -1,4 +1,5 @@
 import express from "express";
+import mongoose from "mongoose";
 import multer from "multer";
 import { PDFParse } from "pdf-parse";
 import auth from "../middleware/auth.js";
@@ -61,7 +62,7 @@ router.get("/", auth, async (req, res) => {
   try {
     // Get unique file names the user has uploaded
     const files = await Knowledge.aggregate([
-      { $match: { userId: req.user.id } },
+      { $match: { userId: new mongoose.Types.ObjectId(req.user.id) } },
       { $group: { _id: "$fileName", count: { $sum: 1 } } },
       { $project: { _id: 0, fileName: "$_id", chunks: "$count" } }
     ]);

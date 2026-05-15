@@ -29,7 +29,7 @@ export const ProfileDescriptionForm = ({ profile }) => {
             value={description}
             maxLength={2000}
             onChange={(event) => setDescription(event.target.value)}
-            className="mt-4 min-h-[400px]"
+            className="mt-4 min-h-[200px] h-[40vh] max-h-[500px]"
             placeholder="Example: I am concise, warm, and direct. I prefer clear next steps, short paragraphs, and a friendly professional tone."
           />
 
