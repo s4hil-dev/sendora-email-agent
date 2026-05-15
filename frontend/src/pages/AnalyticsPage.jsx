@@ -29,7 +29,7 @@ export const AnalyticsPage = () => {
           </h1>
           <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">Performance metrics and email processing trends.</p>
         </div>
-        <div className="flex w-fit rounded-md border border-sky-200 bg-sky-50 p-1 dark:border-slate-700 dark:bg-slate-900">
+        <div className="flex w-fit rounded-md border border-slate-200 bg-slate-50 p-1 dark:border-slate-700 dark:bg-slate-900">
           {ranges.map(range => (
             <Button
               key={range.days}

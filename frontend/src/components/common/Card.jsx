@@ -3,7 +3,7 @@ import clsx from "clsx";
 export const Card = ({ children, className }) => (
   <section
     className={clsx(
-      "rounded-lg border border-sky-200 bg-sky-50/90 shadow-sm shadow-sky-100/60 dark:border-slate-700/80 dark:bg-slate-900/80 dark:shadow-none",
+      "rounded-xl border border-slate-200 bg-white shadow-sm shadow-slate-200/50 dark:border-zinc-800 dark:bg-zinc-900/90 dark:shadow-none",
       className
     )}
   >

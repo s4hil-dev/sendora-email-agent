@@ -7,8 +7,8 @@ export const Topbar = ({ email }) => {
   const nextTheme = theme === "dark" ? "light" : "dark";
 
   return (
-    <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-sky-200 bg-sky-50/90 px-4 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90 lg:pl-72 lg:pr-7">
-      <div className="flex items-center gap-2 rounded-full border border-slate-200 px-3 py-1.5 text-xs font-semibold text-emerald-600 dark:border-slate-700 dark:text-emerald-300">
+    <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-slate-200 bg-white/90 px-4 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/90 lg:pl-72 lg:pr-7">
+      <div className="flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-semibold text-emerald-600 dark:border-zinc-700 dark:bg-zinc-900 dark:text-emerald-400">
         <FiCheckCircle className="h-4 w-4" />
         Syncing
       </div>

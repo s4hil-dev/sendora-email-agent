@@ -8,7 +8,7 @@ import { titleCase } from "../../utils/formatters";
 import { useDisableLabel, useUpdateLabel } from "../../hooks/useLabels";
 import { LabelForm } from "./LabelForm";
 
-const dotColors = ["bg-blue-400", "bg-emerald-400", "bg-amber-400", "bg-violet-400", "bg-rose-400"];
+const dotColors = ["bg-blue-400", "bg-emerald-400", "bg-amber-400", "bg-blue-400", "bg-rose-400"];
 
 export const LabelTable = ({ labels = [] }) => {
   const updateLabel = useUpdateLabel();
@@ -20,12 +20,12 @@ export const LabelTable = ({ labels = [] }) => {
 
   return (
     <Card className="overflow-hidden">
-      <div className="flex flex-col gap-3 border-b border-sky-200 p-4 dark:border-slate-800 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-3 border-b border-slate-200 p-4 dark:border-slate-800 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex items-center gap-3">
-          <FiCheckSquare className="h-4 w-4 text-violet-500 dark:text-violet-300" />
+          <FiCheckSquare className="h-4 w-4 text-blue-500 dark:text-blue-300" />
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">Email Rules & Labels</h2>
         </div>
-        <Badge tone="violet">{labels.filter(label => label.enabled !== false).length} active</Badge>
+        <Badge tone="blue">{labels.filter(label => label.enabled !== false).length} active</Badge>
       </div>
 
       <LabelForm />

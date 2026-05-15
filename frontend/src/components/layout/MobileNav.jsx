@@ -9,7 +9,7 @@ const items = [
 ];
 
 export const MobileNav = () => (
-  <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-sky-200 bg-sky-50/95 px-3 py-1.5 backdrop-blur dark:border-slate-800 dark:bg-slate-950/95 lg:hidden">
+  <nav className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-3 border-t border-slate-200 bg-white/95 px-3 py-1.5 backdrop-blur dark:border-zinc-800 dark:bg-zinc-950/95 lg:hidden">
     {items.map((item) => {
       const Icon = item.icon;
       return (
@@ -19,8 +19,8 @@ export const MobileNav = () => (
           className={({ isActive }) => clsx(
             "flex flex-col items-center gap-1 rounded-md px-2 py-1.5 text-[11px] font-semibold transition",
             isActive
-              ? "bg-violet-500/15 text-violet-600 dark:text-violet-200"
-              : "text-slate-500 dark:text-slate-400"
+              ? "bg-blue-50 text-blue-600 dark:bg-blue-500/10 dark:text-blue-300"
+              : "text-slate-500 hover:bg-slate-50 dark:text-slate-400 dark:hover:bg-zinc-900"
           )}
         >
           <Icon className="h-4 w-4" />

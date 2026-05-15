@@ -48,7 +48,7 @@ export const LabelForm = () => {
   };
 
   return (
-    <div className="grid gap-3 border-b border-sky-200 p-3 dark:border-slate-800 lg:grid-cols-[1.3fr_1fr_1fr_auto_auto] lg:items-end">
+    <div className="grid gap-3 border-b border-slate-200 p-3 dark:border-slate-800 lg:grid-cols-[1.3fr_1fr_1fr_auto_auto] lg:items-end">
       <div>
         <label className="text-xs font-semibold uppercase tracking-wide text-slate-400">Label name</label>
         <Input

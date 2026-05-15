@@ -1,7 +1,7 @@
 import clsx from "clsx";
 
 const controlClass =
-  "w-full rounded-md border border-sky-200 bg-sky-50 px-2.5 py-1.5 text-xs text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-violet-400 focus:ring-2 focus:ring-violet-400/20 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500";
+  "w-full rounded-md border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20 dark:border-zinc-700 dark:bg-zinc-900 dark:text-slate-100 dark:placeholder:text-slate-500";
 
 export const Input = ({ className, ...props }) => (
   <input className={clsx(controlClass, className)} {...props} />
@@ -24,7 +24,7 @@ export const Toggle = ({ checked, onChange, disabled }) => (
     onClick={() => onChange(!checked)}
     className={clsx(
       "relative h-5 w-9 rounded-full transition disabled:cursor-not-allowed disabled:opacity-50",
-      checked ? "bg-emerald-400" : "bg-slate-300 dark:bg-slate-700"
+      checked ? "bg-blue-500" : "bg-slate-300 dark:bg-zinc-700"
     )}
     aria-pressed={checked}
   >

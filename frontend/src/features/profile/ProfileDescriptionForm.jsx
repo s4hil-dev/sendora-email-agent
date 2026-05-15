@@ -16,7 +16,7 @@ export const ProfileDescriptionForm = ({ profile }) => {
   return (
     <Card className="p-4">
       <div className="flex items-start gap-3">
-        <div className="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-violet-100 text-violet-600 dark:bg-violet-400/15 dark:text-violet-200">
+        <div className="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-400/15 dark:text-blue-200">
           <RiRobot2Line className="h-4 w-4" />
         </div>
         <div className="flex-1">
@@ -29,7 +29,7 @@ export const ProfileDescriptionForm = ({ profile }) => {
             value={description}
             maxLength={2000}
             onChange={(event) => setDescription(event.target.value)}
-            className="mt-4 min-h-28"
+            className="mt-4 min-h-[400px]"
             placeholder="Example: I am concise, warm, and direct. I prefer clear next steps, short paragraphs, and a friendly professional tone."
           />
 

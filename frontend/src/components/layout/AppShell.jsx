@@ -12,7 +12,7 @@ export const AppShell = () => {
   if (!isAuthed) return <Navigate to="/login" replace />;
 
   return (
-    <div className="min-h-screen bg-sky-100 text-slate-950 dark:bg-slate-950 dark:text-slate-100">
+    <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-zinc-950 dark:text-slate-50">
       <Sidebar />
       <Topbar email={data?.profile?.email} />
       <main className="pb-20 pt-4 lg:ml-64 lg:pb-8">

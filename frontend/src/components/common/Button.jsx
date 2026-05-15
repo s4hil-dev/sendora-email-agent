@@ -1,10 +1,10 @@
 import clsx from "clsx";
 
 const variants = {
-  primary: "bg-violet-300 text-violet-950 hover:bg-violet-200 dark:bg-violet-300 dark:text-violet-950",
-  success: "bg-emerald-400 text-emerald-950 hover:bg-emerald-300",
-  ghost: "border border-sky-200 bg-sky-50 text-slate-700 hover:bg-sky-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800",
-  subtle: "bg-sky-100 text-slate-700 hover:bg-sky-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+  primary: "bg-blue-600 text-white hover:bg-blue-700 dark:bg-blue-500 dark:text-white dark:hover:bg-blue-600",
+  success: "bg-emerald-500 text-white hover:bg-emerald-600 dark:bg-emerald-500 dark:hover:bg-emerald-600",
+  ghost: "border border-slate-200 bg-white text-slate-700 hover:bg-slate-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-slate-200 dark:hover:bg-zinc-800",
+  subtle: "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-zinc-800 dark:text-slate-200 dark:hover:bg-zinc-700"
 };
 
 export const Button = ({ children, className, variant = "primary", ...props }) => (

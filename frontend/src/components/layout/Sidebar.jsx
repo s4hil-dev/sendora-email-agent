@@ -15,11 +15,11 @@ export const Sidebar = () => {
   const { logout } = useAuth();
 
   return (
-    <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col border-r border-sky-200 bg-sky-50 px-5 py-6 dark:border-slate-800 dark:bg-slate-950 lg:flex">
+    <aside className="fixed inset-y-0 left-0 z-30 hidden w-64 flex-col border-r border-slate-200 bg-white px-5 py-6 dark:border-zinc-800 dark:bg-zinc-950 lg:flex">
       <div className="flex items-start gap-3">
-        <HiSparkles className="mt-1 h-6 w-6 text-violet-400" />
+        <HiSparkles className="mt-1 h-6 w-6 text-blue-600 dark:text-blue-500" />
         <div>
-          <p className="text-xl font-bold tracking-tight text-violet-500 dark:text-violet-300">Sendora AI</p>
+          <p className="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Sendora AI</p>
           <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">Intelligent Gmail</p>
         </div>
       </div>
@@ -34,8 +34,8 @@ export const Sidebar = () => {
               className={({ isActive }) => clsx(
                 "flex items-center gap-3 rounded-md px-3 py-2.5 text-sm font-semibold transition",
                 isActive
-                  ? "bg-violet-500/15 text-violet-700 ring-1 ring-violet-400/30 dark:bg-violet-400/20 dark:text-violet-100"
-                  : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-900"
+                  ? "bg-blue-50 text-blue-700 ring-1 ring-blue-500/30 dark:bg-blue-500/10 dark:text-blue-300"
+                  : "text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-zinc-900"
               )}
             >
               <Icon className="h-4 w-4" />
@@ -48,7 +48,7 @@ export const Sidebar = () => {
       <button
         type="button"
         onClick={logout}
-        className="mt-auto flex items-center gap-3 rounded-md px-3 py-2.5 text-sm font-semibold text-slate-500 transition hover:bg-sky-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-900 dark:hover:text-white"
+        className="mt-auto flex items-center gap-3 rounded-md px-3 py-2.5 text-sm font-semibold text-slate-500 transition hover:bg-slate-100 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-zinc-900 dark:hover:text-white"
       >
         <FiLogOut className="h-4 w-4" />
         Logout

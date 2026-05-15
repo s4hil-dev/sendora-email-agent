@@ -18,13 +18,13 @@ export const EmailActionFilters = ({ filters, setFilters, summary }) => (
           onClick={() => setFilters(current => ({ ...current, tab: tab.value, page: 1 }))}
           className={`h-8 shrink-0 rounded-md border px-3 text-xs font-semibold transition ${
             filters.tab === tab.value
-              ? "border-violet-300 bg-violet-500/15 text-violet-700 shadow-lg shadow-violet-500/10 dark:text-violet-100"
-              : "border-sky-200 bg-sky-50 text-slate-500 hover:bg-sky-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
+              ? "border-blue-300 bg-blue-500/15 text-blue-700 shadow-lg shadow-blue-500/10 dark:text-blue-100"
+              : "border-slate-200 bg-slate-50 text-slate-500 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300 dark:hover:bg-slate-800"
           }`}
         >
           {tab.label}
           {tab.value === "unchecked" && (
-            <span className="ml-2 rounded-full bg-violet-200 px-2 py-0.5 text-xs text-violet-800 dark:bg-violet-300 dark:text-violet-950">
+            <span className="ml-2 rounded-full bg-blue-200 px-2 py-0.5 text-xs text-blue-800 dark:bg-blue-300 dark:text-blue-950">
               {summary?.unchecked || 0}
             </span>
           )}

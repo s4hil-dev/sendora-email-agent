@@ -25,7 +25,7 @@ export const VolumeTrendChart = ({ days = [] }) => (
       <h2 className="text-lg font-bold text-slate-950 dark:text-slate-50">Volume Trend</h2>
       <FiMoreHorizontal className="h-5 w-5 text-slate-400" />
     </div>
-    <div className="flex-1 min-h-0 rounded-md border border-sky-200 bg-sky-100 p-3 dark:border-slate-800 dark:bg-slate-950/60">
+    <div className="flex-1 min-h-0 rounded-md border border-slate-200 bg-slate-100 p-3 dark:border-slate-800 dark:bg-slate-950/60">
       <ResponsiveContainer width="100%" height="100%">
         <AreaChart data={days}>
           <defs>
@@ -91,7 +91,7 @@ export const ActionBreakdown = ({ totals = {} }) => {
 export const LabelDistribution = ({ labels = {} }) => {
   const entries = Object.entries(labels).sort((a, b) => b[1] - a[1]);
   const max = Math.max(...entries.map(([, value]) => value), 1);
-  const colors = ["bg-blue-300", "bg-emerald-400", "bg-rose-300", "bg-violet-300", "bg-slate-400"];
+  const colors = ["bg-blue-300", "bg-emerald-400", "bg-rose-300", "bg-blue-300", "bg-slate-400"];
 
   return (
     <Card className="flex flex-col p-4 overflow-auto">

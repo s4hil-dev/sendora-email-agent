@@ -48,7 +48,7 @@ export const KnowledgeUploadForm = () => {
   return (
     <Card className="p-4">
       <div className="flex items-start gap-3">
-        <div className="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-violet-100 text-violet-600 dark:bg-violet-400/15 dark:text-violet-200">
+        <div className="mt-1 flex h-8 w-8 items-center justify-center rounded-full bg-blue-100 text-blue-600 dark:bg-blue-400/15 dark:text-blue-200">
           <Library className="h-4 w-4" />
         </div>
         
@@ -76,9 +76,9 @@ export const KnowledgeUploadForm = () => {
                 />
               </label>
             ) : (
-              <div className="flex items-center justify-between rounded-lg border border-sky-100 bg-sky-50/50 p-4 dark:border-slate-700 dark:bg-slate-800/50">
+              <div className="flex items-center justify-between rounded-lg border border-slate-100 bg-slate-50/50 p-4 dark:border-slate-700 dark:bg-slate-800/50">
                 <div className="flex items-center space-x-3">
-                  <div className="flex h-10 w-10 items-center justify-center rounded bg-violet-100 text-violet-600 dark:bg-violet-900/30 dark:text-violet-400">
+                  <div className="flex h-10 w-10 items-center justify-center rounded bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400">
                     <FileText className="h-5 w-5" />
                   </div>
                   <div>

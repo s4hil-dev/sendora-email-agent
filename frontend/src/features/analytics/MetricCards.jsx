@@ -5,7 +5,7 @@ import { compactNumber } from "../../utils/formatters";
 const metrics = [
   { key: "totalEmails", label: "Total Emails", icon: FiInbox, tone: "text-blue-400" },
   { key: "reply", label: "Replies Sent", icon: FiSend, tone: "text-emerald-400" },
-  { key: "draft", label: "Drafts Created", icon: FiFileText, tone: "text-violet-400" },
+  { key: "draft", label: "Drafts Created", icon: FiFileText, tone: "text-blue-400" },
   { key: "none", label: "No Action", icon: FiMinusCircle, tone: "text-rose-300" }
 ];
 

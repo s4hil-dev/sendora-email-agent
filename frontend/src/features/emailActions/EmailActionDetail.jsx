@@ -24,9 +24,9 @@ const EmailActionDetailContent = ({ item, onClose, onToggleChecked, isSaving }) 
           onClick={onClose}
         />
         <aside
-          className="fixed inset-y-0 right-0 z-50 flex w-full flex-col border-l border-sky-200 bg-sky-50 shadow-2xl dark:border-slate-700 dark:bg-slate-950 sm:w-[480px]"
+          className="fixed inset-y-0 right-0 z-50 flex w-full flex-col border-l border-slate-200 bg-slate-50 shadow-2xl dark:border-slate-700 dark:bg-slate-950 sm:w-[480px]"
         >
-          <header className="flex items-center justify-between border-b border-sky-200 p-4 dark:border-slate-800">
+          <header className="flex items-center justify-between border-b border-slate-200 p-4 dark:border-slate-800">
             <div className="flex items-center gap-3">
               <button type="button" onClick={onClose} className="rounded-md p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
                 <FiArrowLeft className="h-5 w-5" />
@@ -41,7 +41,7 @@ const EmailActionDetailContent = ({ item, onClose, onToggleChecked, isSaving }) 
           </header>
 
           <div className="flex-1 overflow-y-auto p-4">
-            <div className="grid gap-4 border-b border-sky-200 pb-5 dark:border-slate-800 sm:grid-cols-2">
+            <div className="grid gap-4 border-b border-slate-200 pb-5 dark:border-slate-800 sm:grid-cols-2">
               <div className="sm:col-span-2">
                 <p className="text-xs font-bold uppercase tracking-wider text-slate-400">Subject</p>
                 <p className="mt-2 text-lg font-semibold text-slate-900 dark:text-slate-100">{item.subject || "No subject"}</p>
@@ -52,19 +52,19 @@ const EmailActionDetailContent = ({ item, onClose, onToggleChecked, isSaving }) 
               </div>
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-slate-400">AI Label</p>
-                <Badge tone="violet" className="mt-2">{item.label || "Unlabeled"}</Badge>
+                <Badge tone="blue" className="mt-2">{item.label || "Unlabeled"}</Badge>
               </div>
             </div>
 
             <div className="mt-6 flex items-center justify-between">
-              <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-violet-600 dark:text-violet-200">
+              <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-200">
                 {item.type === "reply" ? <FiCornerUpLeft className="h-4 w-4" /> : <FiFileText className="h-4 w-4" />}
                 Generated {item.type}
               </p>
               <p className="text-sm text-slate-400">{formatDateTime(item.createdAt)}</p>
             </div>
 
-            <div className="mt-4 whitespace-pre-wrap rounded-lg border border-sky-200 bg-sky-100 p-4 text-sm leading-6 text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
+            <div className="mt-4 whitespace-pre-wrap rounded-lg border border-slate-200 bg-slate-100 p-4 text-sm leading-6 text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200">
               {item.body || "No generated body stored."}
             </div>
 
@@ -76,7 +76,7 @@ const EmailActionDetailContent = ({ item, onClose, onToggleChecked, isSaving }) 
             </div>
           </div>
 
-          <footer className="flex flex-col gap-3 border-t border-sky-200 p-4 dark:border-slate-800 sm:flex-row sm:items-center sm:justify-between">
+          <footer className="flex flex-col gap-3 border-t border-slate-200 p-4 dark:border-slate-800 sm:flex-row sm:items-center sm:justify-between">
             <Button variant="ghost" onClick={onClose}>Close</Button>
             <Button
               variant={item.checked ? "ghost" : "success"}

@@ -9,7 +9,7 @@ export const EmailActionTable = ({ items = [], selectedId, onSelect }) => {
   }
 
   return (
-    <div className="overflow-hidden rounded-lg border border-sky-200 bg-sky-50/90 dark:border-slate-700 dark:bg-slate-900/80">
+    <div className="overflow-hidden rounded-lg border border-slate-200 bg-slate-50/90 dark:border-slate-700 dark:bg-slate-900/80">
       <div className="hidden min-w-[780px] lg:block">
         <table className="w-full text-left">
           <thead className="border-b border-slate-200 text-xs uppercase tracking-wider text-slate-400 dark:border-slate-800">
@@ -28,19 +28,19 @@ export const EmailActionTable = ({ items = [], selectedId, onSelect }) => {
                 key={item._id}
                 onClick={() => onSelect(item)}
                 className={`cursor-pointer transition hover:bg-slate-50 dark:hover:bg-slate-800/70 ${
-                  selectedId === item._id ? "bg-violet-500/10 dark:bg-violet-400/10" : ""
+                  selectedId === item._id ? "bg-blue-500/10 dark:bg-blue-400/10" : ""
                 }`}
               >
                 <td className="px-4 py-2.5">
                   {item.checked ? (
-                    <FiCheck className="h-5 w-5 text-violet-500" />
+                    <FiCheck className="h-5 w-5 text-blue-500" />
                   ) : (
                     <FiSquare className="h-5 w-5 text-slate-400" />
                   )}
                 </td>
                 <td className="max-w-[260px] truncate px-4 py-2.5 font-semibold text-slate-900 dark:text-slate-100">{item.subject || "No subject"}</td>
                 <td className="max-w-[220px] truncate px-4 py-2.5 text-slate-500 dark:text-slate-400">{item.to || "Unknown"}</td>
-                <td className="px-4 py-2.5"><Badge tone="violet">{item.label || "Unlabeled"}</Badge></td>
+                <td className="px-4 py-2.5"><Badge tone="blue">{item.label || "Unlabeled"}</Badge></td>
                 <td className="px-4 py-2.5">
                   <Badge tone={item.type === "reply" ? "emerald" : "blue"}>
                     {item.type === "reply" ? <FiCornerUpLeft className="mr-1 h-3.5 w-3.5" /> : <FiFileText className="mr-1 h-3.5 w-3.5" />}
@@ -67,10 +67,10 @@ export const EmailActionTable = ({ items = [], selectedId, onSelect }) => {
                 <p className="font-semibold text-slate-900 dark:text-slate-100">{item.subject || "No subject"}</p>
                 <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">{item.to || "Unknown"}</p>
               </div>
-                    {item.checked ? <FiCheck className="h-5 w-5 text-violet-500" /> : <FiSquare className="h-5 w-5 text-slate-400" />}
+                    {item.checked ? <FiCheck className="h-5 w-5 text-blue-500" /> : <FiSquare className="h-5 w-5 text-slate-400" />}
             </div>
             <div className="flex flex-wrap gap-2">
-              <Badge tone="violet">{item.label || "Unlabeled"}</Badge>
+              <Badge tone="blue">{item.label || "Unlabeled"}</Badge>
               <Badge tone={item.type === "reply" ? "emerald" : "blue"}>{titleCase(item.type)}</Badge>
             </div>
           </button>

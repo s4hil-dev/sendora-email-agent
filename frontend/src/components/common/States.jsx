@@ -8,7 +8,7 @@ export const LoadingState = ({ label = "Loading" }) => (
 );
 
 export const EmptyState = ({ title, description }) => (
-  <div className="flex min-h-32 flex-col items-center justify-center rounded-lg border border-dashed border-sky-300 p-5 text-center dark:border-slate-700">
+  <div className="flex min-h-32 flex-col items-center justify-center rounded-lg border border-dashed border-slate-300 p-5 text-center dark:border-zinc-700">
     <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">{title}</p>
     <p className="mt-2 max-w-sm text-sm text-slate-500 dark:text-slate-400">{description}</p>
   </div>
